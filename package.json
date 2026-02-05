@@ -51,7 +51,7 @@
     "leaflet": "^1.9.4",
     "lucide-react": "^0.473.0",
     "mysql2": "^3.12.0",
-    "next": "15.1.4",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "react": "^19.0.0",
     "react-confetti": "^6.2.2",
